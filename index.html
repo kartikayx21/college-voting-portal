@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>College Voting System</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg,#2b5876,#4e4376);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .logo {
+      width:45px;
+      height:45px;
+      border-radius:10px;
+      background:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#4e4376;
+      font-weight:700;
+    }
+
+    h1 {
+      font-size:1.3rem;
+      color:#fff;
+    }
+
+    nav a {
+      color:#fff;
+      text-decoration:none;
+      margin-left:25px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover { color:#ffd369; }
+
+    .hero {
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .hero h2 {
+      font-size:2.2rem;
+      margin-bottom:10px;
+    }
+
+    .hero p {
+      color:rgba(255,255,255,0.9);
+      font-size:1rem;
+    }
+
+    /* === Cards Section === */
+    .cards {
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      margin-top:50px;
+    }
+
+    .card {
+      background: #ffffff;
+      color: #222;
+      width:280px;
+      border-radius:12px;
+      text-align:center;
+      padding:25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    .card img {
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-bottom:12px;
+      border:3px solid #4e4376;
+      background:#fff;
+      padding:10px;
+    }
+
+    .card h3 {
+      color:#2b5876;
+      margin-bottom:10px;
+    }
+
+    .card p {
+      color:#555;
+      margin-bottom:15px;
+      font-size:0.95rem;
+    }
+
+    .card a button {
+      background: linear-gradient(135deg,#6a11cb,#2575fc);
+      color:#fff;
+      border:none;
+      padding:10px 18px;
+      border-radius:8px;
+      font-weight:600;
+      cursor:pointer;
+      transition: background 0.3s;
+    }
+
+    .card a button:hover {
+      background: linear-gradient(135deg,#5f0ecb,#1f66e5);
+    }
+
+    footer {
+      text-align:center;
+      margin-top:50px;
+      color:rgba(255,255,255,0.8);
+      font-size:0.9rem;
+    }
+
+    @media (max-width:768px) {
+      .cards { flex-direction:column; align-items:center; }
+      .hero h2 { font-size:1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">CV</div>
+        <h1>College Voting System</h1>
+      </div>
+      <nav>
+        <a href="result.php">Results</a>
+        <a href="admin.php">Admin</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h2>Empowering Students to Choose Their Leaders</h2>
+      <p>Participate in your college elections securely — anywhere, anytime.</p>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+      <!-- Login Card -->
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5087/5087579.png" alt="Login Icon">
+        <h3>Login</h3>
+        <p>Access your account to cast your vote.</p>
+        <a href="login.php"><button>Login</button></a>
+      </div>
+
+      <!-- Register Card -->
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/10061/10061369.png" alt="Register Icon">
+        <h3>Register</h3>
+        <p>Create a new account to participate in voting.</p>
+        <a href="register.php"><button>Register</button></a>
+      </div>
+
+      <!-- View Results Card -->
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/9915/9915464.png" alt="Results Icon">
+        <h3>View Results</h3>
+        <p>Check out the current voting results and statistics.</p>
+        <a href="result.php"><button>View Results</button></a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2025 College Voting System. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
+
